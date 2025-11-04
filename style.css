@@ -5,7 +5,7 @@
 }
 
 body {
-  height: 70vh;
+  height: 100vh;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -38,21 +38,21 @@ body {
 /* Emoji style */
 .emoji {
   position: absolute;
-  bottom: 25px;
+  top: -100px; /* Start above screen */
   font-size: clamp(30px, 8vw, 70px);
-  animation: flyUp 2s ease-out forwards;
+  animation: fallDown 2.2s ease-in forwards;
   pointer-events: none;
   text-shadow: 0 0 10px rgba(255,255,255,0.6);
 }
 
-/* Fly animation */
-@keyframes flyUp {
+/* Fall animation */
+@keyframes fallDown {
   0% {
     transform: translateY(0) scale(1);
     opacity: 1;
   }
   100% {
-    transform: translateY(-140vh) scale(1.4);
+    transform: translateY(120vh) scale(1.15);
     opacity: 0;
   }
 }
